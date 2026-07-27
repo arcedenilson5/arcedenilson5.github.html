@@ -1,0 +1,101 @@
+body{
+        background: #020024;
+        background: linear-gradient(180deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+        text-align: justify;
+        text-align: center;
+}
+body{
+    margin: 0;
+    animation: introCool 1.8s ease;
+}
+
+@keyframes introCool{
+    0%{
+        opacity: 0;
+        transform: translateX(-100%) rotate(-15deg) scale(0.8);
+    }
+
+    100%{
+        opacity: 1;
+        transform: translateX(0) rotate(0deg) scale(1);
+    }
+}
+.Titulo{
+    font-size: 70px;
+    text-align: center;
+    font-weight: bold;
+    background: linear-gradient(90deg,#0ce4f0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+a{
+    text-decoration: none;
+}
+.texto{
+    color: #f5f7f8;
+    font-family: "Arimo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    text-align: justify;
+}
+/* From Uiverse.io by LilaRest */ 
+.imagen {
+    background: #24B1B1;
+    background: linear-gradient(180deg,rgba(36, 177, 177, 1) 37%, rgba(245, 245, 245, 0.83) 91%);
+    --grey: #93a1a1;
+    position: relative;
+    padding: 9px;
+    background-color: var(--bg);
+    border-radius: 35px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+.imagen-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-conic-gradient(var(--bg) 0.0000001%, var(--grey) 0.000104%) 60% 60%/600% 600%;
+    filter: opacity(10%) contrast(105%);
+}
+
+.imagen-inner {
+    display: inline-block;
+    overflow: hidden;
+    width: 190px;
+    height: 254px;
+    background-color: var(--contrast);
+    border-radius: 30px;
+  /* Content style */
+    font-size: 30px;
+    font-weight: 900;
+    color: #c7c4c4;
+    font-family: monospace;
+}
+.menu {
+    color: #f5f7f8;
+    padding: 0.7em 1.7em;
+    font-size: 18px;
+    border-radius: 0.5em;
+    background: #e8e8e8;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid #e8e8e8;
+    transition: all 0.3s;
+}
+
+.menu:active {
+    color: #000000;
+    box-shadow: inset 2px 2px 6px #c5c5c5, inset -4px -4px 12px #ffffff;
+}
+.menu{
+	background: #020024;
+    background: linear-gradient(180deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+	transform: scale(1.12);
+}
+.menu{
+    display: inline-block;
+    margin-right: 30px;
+}
